@@ -1,0 +1,11 @@
+torch==2.0.0
+numpy==1.24.2
+albumentations==1.4.18
+opencv-python
+scikit-image
+scikit-learn
+pyyaml
+tqdm
+matplotlib
+pandas
+tensorboard

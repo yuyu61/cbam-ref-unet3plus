@@ -1,0 +1,19 @@
+dataset: isic2018
+data_root: /home/claudeuser/code/data_cache/isic2018
+image_dir: images
+mask_dir: masks
+img_size: 256
+in_channels: 3
+num_classes: 1
+# Standard encoder channels
+encoder_channels: [64, 128, 256, 512, 1024]
+decoder_channels: 64
+
+epochs: 200
+batch_size: 8
+lr: 2.0e-4
+weight_decay: 1.0e-4
+seed: 42
+val_ratio: 0.1
+test_ratio: 0.1
+threshold: 0.5

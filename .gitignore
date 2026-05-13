@@ -1,0 +1,27 @@
+# Checkpoints
+runs/**/*.pth
+
+# Preprocessed data cache
+data_cache/
+
+# Logs & TensorBoard events
+runs/**/*.log
+runs/**/*_nohup.log
+runs/**/tb/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

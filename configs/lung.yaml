@@ -1,0 +1,19 @@
+dataset: lung
+data_root: /root/autodl-tmp/data/lung
+image_dir: 2d_images
+mask_dir: 2d_masks
+img_size: 256
+in_channels: 1
+num_classes: 1
+# Small encoder channels for small dataset
+encoder_channels: [8, 16, 32, 64, 128]
+decoder_channels: 64
+
+epochs: 200
+batch_size: 8
+lr: 2.0e-4
+weight_decay: 1.0e-4
+seed: 42
+val_ratio: 0.1
+test_ratio: 0.1
+threshold: 0.5
